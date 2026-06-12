@@ -24,7 +24,7 @@ export default function ServiceHeating() {
         className="w-full"
       >
         <img
-          src="https://d2xsxph8kpxj0f.cloudfront.net/310519663723424235/Qo5vftHKHgKv9iVwrSKnQt/heating-service-izFh5UdhqXjShgARUQxJtS.webp"
+          src="/manus-storage/heating-service_efde2041.jpg"
           alt="Professional Heating Service"
           className="w-full h-96 object-cover"
         />

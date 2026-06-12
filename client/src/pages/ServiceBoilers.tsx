@@ -24,7 +24,7 @@ export default function ServiceBoilers() {
         className="w-full"
       >
         <img
-          src="https://d2xsxph8kpxj0f.cloudfront.net/310519663723424235/Qo5vftHKHgKv9iVwrSKnQt/boiler-service-69ECk3GXPRzpMbh7q4JSxN.webp"
+          src="/manus-storage/boiler-service_08db5dc9.jpg"
           alt="Professional Boiler Service"
           className="w-full h-96 object-cover"
         />

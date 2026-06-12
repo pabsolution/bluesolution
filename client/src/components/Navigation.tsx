@@ -20,7 +20,7 @@ export default function Navigation() {
         <div className="flex items-center justify-between h-24">
           {/* Logo */}
           <Link href="/" className="flex items-center gap-3 hover:opacity-90 transition-opacity">
-            <img src="/manus-storage/bluefire-logo_d07f710e.png" alt="Bluefire Solutions" className="h-20 object-contain" />
+            <img src="/bluefire-logo.png" alt="Bluefire Solutions" className="h-20 object-contain" />
           </Link>
 
           {/* Desktop Menu */}

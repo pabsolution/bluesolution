@@ -11,7 +11,7 @@ export default function Footer() {
           {/* Company Info */}
           <div>
             <div className="mb-6">
-              <img src="/manus-storage/bluefire-logo_d07f710e.png" alt="Bluefire Solutions" className="h-24 object-contain" />
+              <img src="/bluefire-logo.png" alt="Bluefire Solutions" className="h-24 object-contain" />
             </div>
             <p className="text-gray-400 mb-6 leading-relaxed">
               Professional home services including plumbing, heating, gas, and electrical solutions.

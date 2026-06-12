@@ -24,7 +24,7 @@ export default function ServiceElectrical() {
         className="w-full"
       >
         <img
-          src="https://d2xsxph8kpxj0f.cloudfront.net/310519663723424235/Qo5vftHKHgKv9iVwrSKnQt/electrical-service-BxDtXh2pHuBoJVZw9cPPSs.webp"
+          src="/manus-storage/electrical-service_f06ae03f.jpg"
           alt="Professional Electrical Service"
           className="w-full h-96 object-cover"
         />
